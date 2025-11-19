@@ -1,0 +1,5 @@
+{
+  "name": "AI Inventory Optimization Dashboard",
+  "description": "An intelligent dashboard that uses AI to analyze inventory data, predict restocking needs, visualize turnover rates, and provide actionable alerts for optimizing stock levels.",
+  "requestFramePermissions": []
+}
