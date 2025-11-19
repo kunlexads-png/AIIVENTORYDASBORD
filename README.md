@@ -12,3 +12,4 @@ This is a project built with AI Studio and exported for use in VS Code.
 2. Run `npm install` (if using Node.js/React)
 3. Run `npm start`
 
+# AI-Studio-App
