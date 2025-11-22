@@ -4,7 +4,7 @@
   "private": true,
   "homepage": "https://kunlexads-png.github.io/AI-Studio-App",
   "dependencies": {
-    // your dependencies
+    
   },
   "scripts": {
     "start": "react-scripts start",
